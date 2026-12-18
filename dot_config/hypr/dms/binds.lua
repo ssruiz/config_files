@@ -171,10 +171,6 @@ hl.bind("SUPER + P", hl.dsp.exec_cmd("dms ipc outputs cycleProfile"))
 hl.bind("SUPER + SHIFT + P", hl.dsp.dpms({ action = "toggle" }))
 
 
--- Captura de pantalla con selección + editor
-hl.bind("SUPER + P", hl.dsp.exec_cmd(
-	"bash -c 'grim -g \"$(slurp)\" /tmp/ss.png && satty --filename /tmp/ss.png --copy-command \"wl-copy --type image/png\"'"
-))
 
 -- === System Controls ===
 hl.bind("SUPER + SHIFT + P", hl.dsp.dpms({ action = "toggle" }))

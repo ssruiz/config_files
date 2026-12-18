@@ -1,4 +1,4 @@
--- DMS Window Rules — managed by Dux Shell
+-- DMS Window Rules — managed by Dux Modular Shell
 -- Do not edit manually; changes may be overwritten
 
 -- DMS-RULE: id=wr_1783608879970266598, name=com.gabm.satty
@@ -18,6 +18,15 @@ hl.window_rule({ match = { class = "^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dm
 
 -- DMS-RULE: id=wr_1793379215382235692, name=com.microsoft.VSCode
 hl.window_rule({ match = { class = "^com.microsoft.VSCode$" }, workspace = "2" })
+
+-- DMS-RULE: id=wr_1794308962654939675, name=dev.zed.Zed
+hl.window_rule({ match = { class = "^dev.zed.Zed$" }, workspace = "2" })
+
+-- DMS-RULE: id=wr_1794340769407882372, name=steam
+hl.window_rule({ match = { class = "^steam$" }, workspace = "7" })
+
+-- DMS-RULE: id=wr_1796144683899476596, name=herdr-app
+hl.window_rule({ match = { class = "^herdr-app$" }, workspace = "3" })
 
 -- DMS-RULE: id=dms-window-opaque, name=DMS Window Opaque
 hl.window_rule({ match = { class = "^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$" }, opaque = true })
